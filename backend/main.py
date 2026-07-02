@@ -1,6 +1,7 @@
 from fastapi import FastAPI
+
 from backend.app.api import notes
-from backend.app.database import engine, Base
+from backend.app.database import Base, engine
 
 # Create tables
 Base.metadata.create_all(bind=engine)

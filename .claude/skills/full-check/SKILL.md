@@ -6,6 +6,20 @@ when_to_use: "提交代码前、合并 PR 前、定期质量检查"
 
 # /full-check — 全链路质量验证
 
+## 使用方式
+
+在 Claude Code 中调用：
+
+```
+/full-check
+```
+
+## 执行指令
+
+```bash
+python .claude/skills/full-check/scripts/run_full_check.py 2>&1
+```
+
 ## 执行步骤
 
 ### 1. 代码格式检查

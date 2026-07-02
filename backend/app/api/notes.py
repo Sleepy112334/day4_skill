@@ -1,10 +1,11 @@
+from typing import List
+
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
-from typing import List
 
 from backend.app.database import get_db
 from backend.app.models.note import Note
-from backend.app.schemas.notes import NoteCreate, NoteUpdate, NoteResponse
+from backend.app.schemas.notes import NoteCreate, NoteResponse, NoteUpdate
 
 router = APIRouter()
 
@@ -57,6 +58,4 @@ def delete_note(note_id: int, db: Session = Depends(get_db)):
 
 @router.get("/search/", response_model=List[NoteResponse])
 def search_notes(q: str, db: Session = Depends(get_db)):
-    return db.query(Note).filter(
-        Note.title.contains(q) | Note.content.contains(q)
-    ).all()
+    return db.query(Note).filter(Note.title.contains(q) | Note.content.contains(q)).all()

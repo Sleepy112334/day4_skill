@@ -7,6 +7,20 @@ argument-hint: "<端点名称> <HTTP方法> <路径> [功能描述]"
 
 # /add-endpoint — 一键式 API 端点构造
 
+## 使用方式
+
+在 Claude Code 中调用：
+
+```
+/add-endpoint <端点名称> <HTTP方法> <路径> [功能描述]
+```
+
+## 执行指令
+
+```bash
+python .claude/skills/add-endpoint/scripts/scaffold_endpoint.py "$ARGUMENTS" 2>&1
+```
+
 ## 流程
 
 1. **解析参数** — 端点名称、HTTP 方法、路径、功能描述

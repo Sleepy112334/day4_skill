@@ -5,3 +5,6 @@ backend/data.db
 .env
 .venv/
 venv/
+.ruff_cache/
+.pytest_cache/
+*.egg-info/
