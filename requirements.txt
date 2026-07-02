@@ -1,0 +1,8 @@
+fastapi>=0.115.0,<0.116
+uvicorn>=0.34.0,<0.35
+sqlalchemy>=2.0.0,<2.1
+pytest>=8.0.0,<9.0
+httpx>=0.28.0,<0.29
+ruff>=0.5.0,<0.6
+black>=24.0.0,<25.0
+markitdown[pptx]>=0.1.0
